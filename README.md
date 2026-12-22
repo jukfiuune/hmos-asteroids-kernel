@@ -1,5 +1,8 @@
 # Kernel changes for HarmonyOS NEXT on the Nothing Phone (3a)
 
+> **Archived.** This is a snapshot of November 2026. The kernel changes and their build are kept up to date in
+> [hmos-asteroids](https://github.com/jukfiuune/hmos-asteroids) (`common/kernel/`, `build/build-kernel.sh`).
+
 The kernel side of the hmos-asteroids port: what NullDebris's LineageOS 6.6 kernel for the Nothing Phone (3a)
 (github.com/NullDebris/android_kernel_nothing_sm7635 and its devicetrees and modules) needs to run HarmonyOS.
 
